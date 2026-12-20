@@ -398,7 +398,7 @@
     if (y > 600 && y > lastY + 2) hdr.classList.add("hide"); else if (y < lastY - 2 || y < 600) hdr.classList.remove("hide");
     $("#totop").classList.toggle("show", y > 700);
     if (!reduce) {
-      if (heroInner) { const hp = Math.min(1, y / innerHeight); heroInner.style.transform = `translateY(${hp * 120}px) scale(${1 - hp * .08})`; heroInner.style.opacity = 1 - hp * 1.1; heroBig.style.transform = `translateX(${-hp * 25}%)`; }
+      if (heroInner) { const extra = Math.max(0, heroInner.closest(".hero").offsetHeight - innerHeight); const hp = Math.min(1, Math.max(0, y - extra) / innerHeight); heroInner.style.transform = `translateY(${hp * 120}px) scale(${1 - hp * .08})`; heroInner.style.opacity = 1 - hp * 1.1; heroBig.style.transform = `translateX(${-hp * 25}%)`; }
       ghosts.forEach(g => g.style.transform = `translateX(${g.parentElement.getBoundingClientRect().top * +g.dataset.speed}px)`);
       pars.forEach(p => { const b = p.parentElement.getBoundingClientRect(); p.style.transform = `translateY(${(b.top + b.height / 2 - innerHeight / 2) * -p.dataset.par}px)`; });
       if (marq) {

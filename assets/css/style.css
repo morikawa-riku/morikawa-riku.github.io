@@ -261,8 +261,15 @@ footer.site nav{display:flex;gap:26px}
   nav.g,header .btn-sm{display:none}
   .burger{display:grid;gap:6px;width:26px}.burger i{height:2px;background:#fff;display:block}
   header.scrolled .burger i{background:var(--ink)}
-  .hero .wrap{grid-template-columns:1fr;padding-top:110px}
-  .hero-visual{display:none}
+  .hero{height:auto;min-height:100vh}
+  .hero-inner{height:auto}
+  .hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:110px;padding-bottom:64px}
+  .hero-visual{width:min(100%,360px);height:430px;margin:0 auto}
+  .portrait{inset:10px 30px 40px 30px}
+  .chip{padding:10px 14px;font-size:11px}
+  .chip b{font-size:20px}
+  .chip.c1{left:-8px;top:40px}.chip.c2{right:-8px;top:200px}.chip.c3{left:10px}
+  .scroll-cue{display:none}
   .stats .row{grid-template-columns:repeat(2,1fr)}
   .about,.skills,.career{grid-template-columns:1fr;gap:48px}
   .about-badge{right:12px}
