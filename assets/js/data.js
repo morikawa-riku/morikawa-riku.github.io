@@ -81,18 +81,18 @@ window.SITE = {
      bar: true のものがトップページの棒グラフに表示されます */
   skills: [
     { cat: "LANGUAGE", label: "言語", items: [
-      { name: "Python",     years: 7,  level: 5, bar: true },
+      { name: "PHP",        years: 10, level: 5, bar: true },
+      { name: "JavaScript", years: 10, level: 5, bar: true },
       { name: "SQL",        years: 10, level: 5, bar: true },
-      { name: "TypeScript", years: 5,  level: 4, bar: true },
-      { name: "JavaScript", years: 4,  level: 4 },
-      { name: "PHP",        years: 2,  level: 3 }
+      { name: "Python",     years: 7,  level: 5, bar: true },
+      { name: "TypeScript", years: 5,  level: 4, bar: true }
     ]},
     { cat: "FRAMEWORK", label: "フレームワーク", items: [
-      { name: "React",           years: 5, level: 4 },
+      { name: "Laravel",         years: 7, level: 5 },
+      { name: "React",           years: 7, level: 5 },
       { name: "Django",          years: 3, level: 4 },
       { name: "FastAPI",         years: 3, level: 4 },
-      { name: "Node.js / Express", years: 1, level: 2 },
-      { name: "Laravel",         years: 1, level: 2 }
+      { name: "Node.js / Express", years: 1, level: 2 }
     ]},
     { cat: "DATABASE", label: "データベース", items: [
       { name: "PostgreSQL", years: 7, level: 5, bar: true },
