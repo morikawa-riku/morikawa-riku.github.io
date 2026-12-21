@@ -13,7 +13,6 @@ GitHub Pages でそのまま公開できる静的サイトです（ビルド不�
 | `assets/images/hero-portrait.png` | メインビジュアル人物（背景透過） | 1000×1250px |
 | `assets/images/profile.jpg` | プロフィール写真 | 960×1200px |
 | `assets/images/works/01.jpg` 〜 | 実績サムネイル（data.js の image 名） | 1200×750px |
-| `assets/images/ogp.png` | SNS共有用画像 | 1200×630px |
 | `favicon.ico` | ファビコン | 32×32px |
 | `assets/icons/icon-180.png` | スマホのホーム画面アイコン | 180×180px |
 
